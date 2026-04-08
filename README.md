@@ -1,16 +1,54 @@
-## Hi there 👋
+<!-- Banner -->
+<img width="1860" height="504" alt="github-header-banner" src="https://github.com/user-attachments/assets/40f256eb-fb55-43df-beb6-007fc658eb58" />
 
-<!--
-**marufhasanswe/marufhasanswe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Maruf Hasan  
+### 💻 Frontend Developer
 
-Here are some ideas to get you started:
+📍 Kishoreganj, Dhaka, Bangladesh  
+📧 marufhasanswe@gmail.com  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+I am a passionate frontend developer who loves building modern and user-friendly web applications.
+
+- 🌱 I’m currently exploring Next.js  
+- 💼 I’m working on a Distribution Management Website  
+- 🧠 Learning advanced React concepts  
+- 🧠 Strong foundation in C++ and Python (problem solving & logic building) 
+- ⚡ I enjoy solving UI/UX challenges  
+
+---
+
+## 🛠️ Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,python,cpp,mysql,git,github" />
+</p>
+
+---
+
+## 🌐 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/marufhasan-dev/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+  <a href="https://www.facebook.com/marufhasan.dev/"><img src="https://skillicons.dev/icons?i=twitter" /></a>
+  <a href="https://snapchat.com/"><img src="https://img.icons8.com/color/48/snapchat.png" width="40"/></a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=marufhasanswe&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marufhasanswe&layout=compact&theme=radical" />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=marufhasanswe&theme=radical" />
+</p>
