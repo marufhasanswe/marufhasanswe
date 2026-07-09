@@ -10,7 +10,7 @@
 ---
 
 ## 🚀 About Me
-I am a passionate frontend developer who loves building modern and user-friendly web applications.
+I am a Frontend Web Developer passionate about building modern, responsive, and user-friendly web applications. I enjoy working with React.js, Next.js, and JavaScript to create clean and interactive user interfaces. I am continuously learning new technologies and improving my problem-solving skills. My goal is to develop scalable applications that deliver excellent user experiences.
 
 - 🌱 I’m currently exploring Next.js  
 - 💼 I’m working on a Distribution Management Website  
