@@ -38,13 +38,22 @@ I am a Frontend Web Developer passionate about building modern, responsive, and 
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub & LeetCode Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marufhasanswe&show_icons=true&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marufhasanswe&layout=compact&theme=radical" />
-</p>
+<table>
+<tr>
+<td width="50%">
 
+<img src="https://github-readme-streak-stats.herokuapp.com?user=marufhasanswe&theme=radical&hide_border=true" alt="GitHub Streak Stats"/>
+
+</td>
+<td width="50%">
+
+<img src="https://leetcard.jacoblin.cool/marufhasanswe?theme=dark&font=Baloo&ext=contest" alt="LeetCode Stats"/>
+
+</td>
+</tr>
+</table>
 ---
 
 ## 🔥 GitHub Streak
